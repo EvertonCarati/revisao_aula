@@ -14,3 +14,9 @@ jobs:
         run: |
           echo "Você criou sua primeira ação" 
           echo "Parabens"
+  segundo-job:
+      name: "Instalação do Ambiente NodeJS"
+      runs-on: ubuntu-latest
+      steps:
+        -  name: "Verificação da Versão do NodeJS atual"
+           run:  node --version
