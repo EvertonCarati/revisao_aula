@@ -12,5 +12,5 @@ jobs:
         run: echo "Hello World !!!"
       - name: "Segunda Ação"
         run: |
-          echo: "Você criou sua primeira ação" 
-          echo: "Parabens"
+          echo "Você criou sua primeira ação" 
+          echo "Parabens"
